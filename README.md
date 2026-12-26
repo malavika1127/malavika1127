@@ -4,7 +4,7 @@
 
 # Malavika Badam
 
-<i>Software Engineer, allergic to systems that fail silently</i>
+<i>B.Tech (Hons.) CSE '26 | Indian Institute of Information Technology Kottayam | Passionate about Software Engineering, Data Science,Data Analytics & Emerging Technologies</i>
 
 <br>
 
@@ -23,30 +23,46 @@
 
 ### about
 
-```bash
 $ whoami
-CSE undergraduate — full-stack systems, applied ML, LLM/VLM integration
-still figuring out which one becomes "the specialty"
-```
-
-Most of my work sits between production engineering and applied ML — building pipelines that hold up at real scale, then using LLMs and VLMs to make sense of the mess that scale creates. Outside of that, it's mostly LeetCode and reading about whatever broke last.
+B.Tech (Hons.) CSE Graduate — IIIT Kottayam, Class of 2026
+Passionate about Software Engineering, Data Analytics, AI/ML and building impactful solutions.
 
 ```yaml
 publications:
-  - title: "Human Activity Recognition: LLM-Based Summarization over a
-            Computer-Vision Pipeline"
+  - title: "Human Activity Recognition and Video Summarization"
     venue: IEEE DLCV 2026
     result: Accepted — 92% accuracy across 120 activity classes
+
+  - title: "360-Degree Video Geo-Localization via Cross-View Matching"
+    venue: ICADCML
+    result: Accepted — 70% Recall@10 on 2,000 GPS-associated samples
 ```
 
 - Shortlisted for Amazon ML Summer School 2025 — top 3% nationwide
-- Currently reading into agentic pipelines, retrieval accuracy, and whatever Copilot suggests that I have to double-check anyway
+- Currently exploring Data Analytics, Agentic AI, LLM pipelines, and emerging technologies while continuously learning and building new projects.
 
 <br>
 
 ### featured projects
 
 ```
+Sales & Customer Analytics Dashboard
+  Analysed 9,000+ retail sales records using SQL, CTEs and window functions.
+  Built interactive Power BI dashboards to explore sales trends,
+  customer segments, regional performance and profitability.
+
+Food Delivery Customer Churn Prediction
+  Developed classification models using Logistic Regression,
+  Random Forest and XGBoost, achieving 97% accuracy.
+  Applied feature engineering, cross-validation and feature importance
+  analysis to identify key customer churn drivers.
+  
+360-Degree Video Geo-Localization via Cross-View Matching
+  Developed an attention-based multi-view fusion framework using
+  KITTI-360 and satellite imagery across 2,000 GPS-associated samples.
+  Achieved 70% Recall@10 using contrastive learning and GPS regression.
+  Research accepted at ICADCML.
+  
 MediFusion — Integrated Healthcare Platform
   Full-stack MERN app: appointment booking, health alerts, patient reviews.
   Auth, role-based access control, Twilio-powered automated notifications.
@@ -99,13 +115,17 @@ FlightPulse — Cascading Flight-Delay Risk Engine
 <img src="https://img.shields.io/badge/LLMs%2FVLMs-4A4A4A?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logoColor=white"/>
 
+<br><br>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+
 </div>
-
-<br>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
 
 **hands-on**
 ```yaml
@@ -114,6 +134,10 @@ full-stack:    React, Node.js/Express, REST APIs, OOD
 ml/llm:        LLMs, VLMs, Prompt Engineering, PyTorch, TensorFlow
 data:          MySQL, MongoDB, Data Validation, EDA
 tools:         Git, GitHub Copilot, Docker, AWS, FastAPI, Scrum/Agile
+data_analysis:   Pandas, NumPy, EDA, Statistical Analysis,
+                 Feature Engineering, Data Validation
+visualization:   Power BI, Tableau, Excel, Matplotlib, Seaborn
+
 ```
 
 </td>
@@ -138,6 +162,9 @@ speaking:      Oral '23 Summit, IIIT Kottayam
 LLM/VLM Pipelines                Agentic Workflows
 Distributed Data Ingestion       Retrieval-Augmented Systems
 Performance Optimization         Contact-Graph Routing
+Customer Analytics             Predictive Modelling
+Statistical Analysis           Data-Driven Decision Making
+Data Visualisation             LLM-Based Analytics
 ```
 
 <br>
@@ -157,6 +184,9 @@ Performance Optimization         Contact-Graph Routing
 <div align="center">
 
 <a href="mailto:malavikabadam00@gmail.com"><img src="https://img.shields.io/badge/-malavikabadam00%40gmail.com-041016?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="mailto:alsomalavikabadam1127@gmail.com">
+  <img src="https://img.shields.io/badge/Secondary_Email-malavikabadam1127%40gmail.com-041016?style=flat&logo=gmail&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/malavika-badam-950988271"><img src="https://img.shields.io/badge/-LinkedIn-0B2A3B?style=flat&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/malavika1127"><img src="https://img.shields.io/badge/-malavika1127-123B4F?style=flat&logo=github&logoColor=white" /></a>
 
